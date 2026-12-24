@@ -3,9 +3,9 @@
 <p align="center"><strong>Implementation, automation, and support for the systems law firms run on, with partner depth in Clio, MyCase, and Lawmatics. Security-first.</strong></p>
 
 <p align="center">
-  <a href="https://mhsbsolutions.com">mhsbsolutions.com</a> ·
-  <a href="https://efficient.esq">efficient.esq</a> ·
-  <a href="https://lexlabsystems.com">LexLabs</a>
+  <a href="https://www.mhsbsolutions.com/?utm_source=github&utm_medium=social&utm_campaign=company-page">mhsbsolutions.com</a> ·
+  <a href="https://efficient.esq/?utm_source=github&utm_medium=social&utm_campaign=company-page">Efficient Esq.</a> ·
+  <a href="https://lexlabsystems.com/?utm_source=github&utm_medium=social&utm_campaign=company-page">LexLabs</a>
 </p>
 
 ---
@@ -17,15 +17,15 @@ We serve law firms, in-house legal departments, and legal-tech teams adopting AI
 ### Proof, in the open
 
 - **[LLM Security for Law Firms](https://mhsbai.github.io/llm-security-for-law-firms/):** a live, open threat model and adoption checklist for running LLMs inside a law firm. [Source](https://github.com/MHSBai/llm-security-for-law-firms).
-- **Free calculators for firms:** decision tools a firm can run today, including the [Intake Revenue Leak Calculator](https://mhsbsolutions.com/tools/intake-revenue-leak-calculator/), the [Legal Automation ROI Calculator](https://mhsbsolutions.com/tools/legal-automation-roi-calculator/), and the [Matter Profitability Calculator](https://mhsbsolutions.com/tools/matter-profitability-calculator/).
+- **Free calculators for firms:** decision tools a firm can run today, including the [Intake Revenue Leak Calculator](https://www.mhsbsolutions.com/tools/intake-revenue-leak-calculator/?utm_source=github&utm_medium=social&utm_campaign=company-page), the [Legal Automation ROI Calculator](https://www.mhsbsolutions.com/tools/legal-automation-roi-calculator/?utm_source=github&utm_medium=social&utm_campaign=company-page), and the [Matter Profitability Calculator](https://www.mhsbsolutions.com/tools/matter-profitability-calculator/?utm_source=github&utm_medium=social&utm_campaign=company-page).
 
 ### Our Ecosystem
 
 The MHSB network spans consulting, productized automation, and governance:
 
-*   **[MHSB Solutions](https://mhsbsolutions.com):** Custom implementation, integrations (Clio, MyCase, Lawmatics), and optimization.
-*   **[LexLabs](https://lexlabsystems.com):** Single-outcome, automated Lawmatics systems (like the Intake Velocity Engine) deployed directly into firm accounts.
-*   **[efficient.esq](https://efficient.esq):** AI governance, workflow diagnostics, and ABA Formal Opinion 512 readiness reviews.
+*   **[MHSB Solutions](https://www.mhsbsolutions.com/?utm_source=github&utm_medium=social&utm_campaign=company-page):** Custom implementation, integrations (Clio, MyCase, Lawmatics), and optimization.
+*   **[LexLabs](https://lexlabsystems.com/?utm_source=github&utm_medium=social&utm_campaign=company-page):** Single-outcome, automated Lawmatics systems (like the Intake Velocity Engine) deployed directly into firm accounts.
+*   **[Efficient Esq.](https://efficient.esq/?utm_source=github&utm_medium=social&utm_campaign=company-page):** AI governance, workflow diagnostics, and ABA Formal Opinion 512 readiness reviews.
 *   **[legalai.help](https://legalai.help/?utm_source=github&utm_medium=social&utm_campaign=company-page):** A reference on the AI features of legal practice software.
 *   **[legalaicompliance.help](https://legalaicompliance.help/?utm_source=github&utm_medium=social&utm_campaign=company-page):** A register of rules and guidance on the use of AI in legal practice.
 
@@ -36,4 +36,4 @@ The MHSB network spans consulting, productized automation, and governance:
 
 ### Work With Us
 
-Adopting AI in a regulated practice and want it done defensibly? Reach us at **[info@mhsbsolutions.com](mailto:info@mhsbsolutions.com)** or start at [mhsbsolutions.com](https://mhsbsolutions.com).
+Adopting AI in a regulated practice and want it done defensibly? Reach us at **[info@mhsbsolutions.com](mailto:info@mhsbsolutions.com)** or start at [mhsbsolutions.com](https://www.mhsbsolutions.com/?utm_source=github&utm_medium=social&utm_campaign=company-page).
