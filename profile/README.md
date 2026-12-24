@@ -26,6 +26,8 @@ The MHSB network spans consulting, productized automation, and governance:
 *   **[MHSB Solutions](https://mhsbsolutions.com):** Custom implementation, integrations (Clio, MyCase, Lawmatics), and optimization.
 *   **[LexLabs](https://lexlabsystems.com):** Single-outcome, automated Lawmatics systems (like the Intake Velocity Engine) deployed directly into firm accounts.
 *   **[efficient.esq](https://efficient.esq):** AI governance, workflow diagnostics, and ABA Formal Opinion 512 readiness reviews.
+*   **[legalai.help](https://legalai.help/?utm_source=github&utm_medium=social&utm_campaign=company-page):** A reference on the AI features of legal practice software.
+*   **[legalaicompliance.help](https://legalaicompliance.help/?utm_source=github&utm_medium=social&utm_campaign=company-page):** A register of rules and guidance on the use of AI in legal practice.
 
 ### How We Work
 
