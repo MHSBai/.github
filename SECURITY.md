@@ -54,4 +54,4 @@ Because we build deterministic, human-in-the-loop AI systems for the legal profe
 MHSB Solutions supports safe harbor for security researchers. We will not pursue legal action against researchers who discover and report vulnerabilities in good faith, provided they adhere to this policy, do not exploit the vulnerability beyond what is necessary to prove its existence, and do not compromise, alter, or expose live client data.
 
 ---
-*For general inquiries, workflow audits, or ABA Formal Opinion 512 readiness diagnostics, please visit [efficient.esq](https://efficient.esq) or [mhsbsolutions.com](https://mhsbsolutions.com).*
+*For general inquiries, workflow audits, or ABA Formal Opinion 512 readiness diagnostics, please visit [Efficient Esq.](https://efficient.esq/?utm_source=github&utm_medium=social&utm_campaign=company-page) or [mhsbsolutions.com](https://www.mhsbsolutions.com/?utm_source=github&utm_medium=social&utm_campaign=company-page).*
